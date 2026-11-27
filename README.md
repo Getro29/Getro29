@@ -9,7 +9,7 @@
 
 <p align="center"><code>■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■</code></p>
 
-## ▶ 01 · SOBRE MIM
+## 01 // SOBRE MIM
 
 ```txt
 > STATUS ........ ONLINE
@@ -21,7 +21,7 @@
 
 Crio sistemas que resolvem o dia a dia de pequenos negócios: agendamento online, pagamento por Pix, controle financeiro e painéis de gestão.
 
-## ▶ 02 · ARSENAL
+## 02 // ARSENAL
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -29,7 +29,7 @@ Crio sistemas que resolvem o dia a dia de pequenos negócios: agendamento online
   </a>
 </p>
 
-## ▶ 03 · FASES CONCLUÍDAS
+## 03 // FASES CONCLUÍDAS
 
 | Fase | Missão | Equipamento |
 |---|---|---|
@@ -37,14 +37,14 @@ Crio sistemas que resolvem o dia a dia de pequenos negócios: agendamento online
 | **NorteFinance** <sub>(privado)</sub> | SaaS de diagnóstico financeiro e tributário para pequenas empresas e contadores: margens, custos, benchmarks do setor e alertas de caixa e de impostos. | — |
 | [**caderno**](https://github.com/Getro29/caderno) | Um app pessoal, o primeiro de vários que vou criar. | JavaScript |
 
-## ▶ 04 · STATS
+## 04 // STATS
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Getro29&show_icons=true&title_color=e60012&icon_color=e60012&text_color=f5f5f5&bg_color=0a0a0a&border_color=e60012&count_private=true&custom_title=PLAYER%20STATS" alt="Estatísticas" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Getro29&layout=compact&title_color=e60012&text_color=f5f5f5&bg_color=0a0a0a&border_color=e60012&custom_title=SKILL%20TREE" alt="Linguagens" />
 </p>
 
-## ▶ 05 · CONTATO
+## 05 // CONTATO
 
 <p align="center">
   <a href="https://www.instagram.com/getro__/"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=e60012&labelColor=e60012" alt="Instagram" /></a>
