@@ -7,11 +7,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=800&color=3FB950&center=true&vCenter=true&width=520&lines=Ol%C3%A1!+Eu+sou+o+Getro+%F0%9F%91%8B;Crio+sistemas+web+com+IA+e+vibe+code;Agenda%2C+finan%C3%A7as+e+gest%C3%A3o+para+pequenos+neg%C3%B3cios" alt="Apresentação" />
 </p>
 
-## 🌿 Sobre mim
+## Sobre mim
 
 Sou do Brasil e transformo ideias em sistemas que resolvem problemas do dia a dia de pequenos negócios: agendamento online, pagamento por Pix, controle financeiro e painéis de gestão. Trabalho com **vibe code**, construindo com IA do jeito certo, com segurança e testes desde o primeiro commit.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -19,7 +19,7 @@ Sou do Brasil e transformo ideias em sistemas que resolvem problemas do dia a di
   </a>
 </p>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 | Projeto | O que é | Stack |
 |---|---|---|
@@ -27,14 +27,14 @@ Sou do Brasil e transformo ideias em sistemas que resolvem problemas do dia a di
 | **NorteFinance** <sub>(privado)</sub> | SaaS de diagnóstico financeiro e tributário para pequenas empresas e contadores: margens, custos, benchmarks do setor e alertas de caixa e de impostos. | — |
 | [**caderno**](https://github.com/Getro29/caderno) | Um app pessoal, o primeiro de vários que vou criar. | JavaScript |
 
-## 📊 Estatísticas
+## Estatísticas
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Getro29&show_icons=true&theme=github_dark&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117&hide_border=true&count_private=true" alt="Estatísticas" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Getro29&layout=compact&theme=github_dark&title_color=3fb950&text_color=c9d1d9&bg_color=0d1117&hide_border=true" alt="Linguagens" />
 </p>
 
-## 📫 Contato
+## Contato
 
 <p align="center">
   <a href="https://www.instagram.com/getro__/"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=3fb950" alt="Instagram" /></a>
