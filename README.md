@@ -35,7 +35,7 @@ Crio sistemas que resolvem o dia a dia de pequenos negócios: agendamento online
 |---|---|---|
 | **Agenda Salão** <sub>(privado)</sub> | Agendamento online para salão de beleza e unhas, com sinal por Pix, pacotes, painel com login em dois fatores, financeiro e indicadores. No ar em produção. | React · TypeScript · Supabase · Cloudflare |
 | **NorteFinance** <sub>(privado)</sub> | SaaS de diagnóstico financeiro e tributário para pequenas empresas e contadores: margens, custos, benchmarks do setor e alertas de caixa e de impostos. | — |
-| [**caderno**](https://github.com/Getro29/caderno) | Um app pessoal, o primeiro de vários que vou criar. | JavaScript |
+| [**bit-life**](https://github.com/Getro29/bit-life) | Um app pessoal, o primeiro de vários que vou criar. | JavaScript |
 
 ## 04 // STATS
 
