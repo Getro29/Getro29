@@ -17,30 +17,18 @@ Crio sites, sistemas e jogos de navegador do zero até a produção: agendamento
 
 ---
 
-## 01 // LINGUAGENS
+## 01 // LINHAS DE CÓDIGO
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<!-- LINHAS:INICIO -->
+| | Linguagem | Linhas | |
+|:-:|:--|--:|:--|
+| <img src="https://skillicons.dev/icons?i=js" height="20" /> | **JavaScript** | 6.909 | `██████████` 86% |
+| <img src="https://skillicons.dev/icons?i=css" height="20" /> | **CSS** | 1.001 | `█░░░░░░░░░` 12% |
+| <img src="https://skillicons.dev/icons?i=py" height="20" /> | **Python** | 107 | `█░░░░░░░░░` 1% |
+| <img src="https://skillicons.dev/icons?i=html" height="20" /> | **HTML** | 54 | `█░░░░░░░░░` 1% |
 
-### <img src="https://skillicons.dev/icons?i=ts" height="22" align="center" /> TypeScript <sub>— main</sub>
-`██████████` Front e back de quase tudo: React, Next.js, Astro e o motor dos jogos.
-
-### <img src="https://skillicons.dev/icons?i=js" height="22" align="center" /> JavaScript
-`████████░░` Apps sem build (Bit-life), Express no Cloudflare Workers.
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://skillicons.dev/icons?i=postgres" height="22" align="center" /> SQL / PostgreSQL
-`███████░░░` Supabase, Prisma, RLS e migrações.
-
-### <img src="https://skillicons.dev/icons?i=html,css" height="22" align="center" /> HTML · CSS
-`█████████░` Layout na mão, Tailwind, pixel art e animação em CSS.
-
-</td>
-</tr>
-</table>
+<sub>**8.071 linhas** de código em 2 repositórios (públicos), sem contar linhas vazias, dependências e arquivos gerados. Atualizado toda semana.</sub>
+<!-- LINHAS:FIM -->
 
 ### ARSENAL
 
