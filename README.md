@@ -22,12 +22,13 @@ Crio sites, sistemas e jogos de navegador do zero até a produção: agendamento
 <!-- LINHAS:INICIO -->
 | | Linguagem | Linhas | |
 |:-:|:--|--:|:--|
-| <img src="https://skillicons.dev/icons?i=js" height="20" /> | **JavaScript** | 6.909 | `██████████` 86% |
-| <img src="https://skillicons.dev/icons?i=css" height="20" /> | **CSS** | 1.001 | `█░░░░░░░░░` 12% |
+| <img src="https://skillicons.dev/icons?i=js" height="20" /> | **JavaScript** | 7.530 | `██████████` 86% |
+| <img src="https://skillicons.dev/icons?i=css" height="20" /> | **CSS** | 1.018 | `█░░░░░░░░░` 12% |
 | <img src="https://skillicons.dev/icons?i=py" height="20" /> | **Python** | 107 | `█░░░░░░░░░` 1% |
 | <img src="https://skillicons.dev/icons?i=html" height="20" /> | **HTML** | 54 | `█░░░░░░░░░` 1% |
+| <img src="https://skillicons.dev/icons?i=postgres" height="20" /> | **SQL** | 8 | `█░░░░░░░░░` 0% |
 
-<sub>**8.071 linhas** de código em 2 repositórios (públicos), sem contar linhas vazias, dependências e arquivos gerados. Atualizado toda semana.</sub>
+<sub>**8.717 linhas** de código em 3 repositórios (públicos), sem contar linhas vazias, dependências e arquivos gerados. Atualizado toda semana.</sub>
 <!-- LINHAS:FIM -->
 
 ### ARSENAL
